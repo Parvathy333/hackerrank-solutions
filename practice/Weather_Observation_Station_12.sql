@@ -1,0 +1,3 @@
+/*
+Enter your query here.
+*/select distinct CITY from STATION where left(CITY,1) not in ('a','e','i','o','u') AND right(CITY,1) not in ('a','e','i','o','u')
