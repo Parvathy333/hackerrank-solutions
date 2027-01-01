@@ -1,33 +1,18 @@
 # HackerRank Solutions
 
-Accepted HackerRank practice and contest solutions, organized by track.
+A collection of accepted HackerRank practice and contest solutions, organized by track for revision and progress tracking.
 
-**Total Solutions:** 141
+## Overview
 
-## Summary
+- **Platform:** [HackerRank](https://www.hackerrank.com/)
+- **Focus:** Problem solving, SQL, language fundamentals, and coursework/contest tracks
+- **Languages:** Python, C, Java, MySQL
 
-| Language | Solutions |
-| :--- | ---: |
-| Python 3 | 83 |
-| PyPy 3 | 32 |
-| MySQL | 18 |
-| C | 6 |
-| Java | 2 |
+## Repository Structure
 
-## Structure
+- [`practice/`](./practice) — General HackerRank practice challenges.
+- [`contests/`](./contests) — College lab and contest submissions grouped by track.
 
-| Track | Solutions |
-| :--- | ---: |
-| [`practice/`](./practice) | 54 |
-| [`contests/all2026-27A3/`](./contests/all2026-27A3) | 24 |
-| [`contests/koc2026-27A2/`](./contests/koc2026-27A2) | 20 |
-| [`contests/koc2026-27A1/`](./contests/koc2026-27A1) | 17 |
-| [`contests/wk1cpp2026-27koc/`](./contests/wk1cpp2026-27koc) | 9 |
-| [`contests/io2026-2027koc/`](./contests/io2026-2027koc) | 8 |
-| [`contests/V9kR3mX7pL2wQ8/`](./contests/V9kR3mX7pL2wQ8) | 4 |
-| [`contests/Zp4Tn8Qw6Yh2Ks/`](./contests/Zp4Tn8Qw6Yh2Ks) | 3 |
-| [`contests/koc2026-27mock1/`](./contests/koc2026-27mock1) | 2 |
+## Syncing
 
-## Notes
-
-Historical accepted submissions were imported from HackerRank's data export; new submissions solved in the browser are synced via LeetHub AI.
+Historical accepted submissions were imported from HackerRank's data export. New accepted submissions solved in the browser are synced automatically via LeetHub AI.
